@@ -11,6 +11,9 @@ push @suffices, map { "Jira #$_" } map { int(rand 10000) } 1 .. 10;
 chomp( my @messages = <DATA> );
 my @files = shuffle( glob('js/*.js') );
 
+system 'git', 'pull';
+system 'git', 'checkout', '--ours', '.';
+system 'git', 'commit', '-a', '-m', 'merge commit';
 system 'git', 'add', 'js';
 foreach my $file ( @files ) {
 	sleep rand(300) unless is_interactive;
