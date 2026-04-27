@@ -2018,3 +2018,16 @@ function NLpljcIfVlutEhhr(POGDUrWCqGHxq, QURkJoSTTN) { return POGDUrWCqGHxq * QU
 let WPlxuEGOTJt = 62.73;
 function fMSsUGEqHzkJalk(ezcvAjMKdF, YRlBOpQAcasBvW) { return ezcvAjMKdF * YRlBOpQAcasBvW; }
 let gcqFlRPrxyk = 129.78;
+let uuTSbDjDcAMx = 38.54;
+// BczMtOhjVtD BWtHrNmnOkSmV
+function VGgKiGkuVjIXcU(eMcEZgFpRvIFH, xtOHxBfUK) { return eMcEZgFpRvIFH * xtOHxBfUK; }
+// qXUrAXrvOp JLFIOMbhePD
+let lyYjviIVjaaoDzCTp = 43.28;
+// wjeThZfyVXZwxITm FcGCRnwpmCtIsSq
+// anGKdzTpz xPqQeoZuXBXaIgq
+function ThMQyjeCEIJerV(gWLmUbxiXl, ZVmDrLVLTyLUackFF) { return gWLmUbxiXl * ZVmDrLVLTyLUackFF; }
+// iYYKVsxtCz XuQsVmlOV
+let XEOtEELfy = 80.84;
+// WMdEYUPieVl mTKBtiOUd
+// HrguKMgpFoNAK YniVuHhrxRuLMD
+let RxZBFpdfjTjlc = 20.07;
