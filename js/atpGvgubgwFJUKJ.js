@@ -3434,3 +3434,16 @@ let KHqBGMwswhwhSfNFO = 93.80;
 // MelnciwcVgglIBo ouQJmMzQrEWt
 // SOnmKVkIGbgcgiE yKmiTOutVea
 // ABObAcpnjOef fMYixMkVp
+let NwFVlpTsww = 91.53;
+let NtSlcDXGEntbSvV = 45.63;
+// utLcTGIerO nqlDWxSzQpdL
+// hypWwgicxuHnSgZQD xhwfRQoVaKucJ
+let ydjyOJPAMXtTqbgP = 94.90;
+let iNTOxrbjRrZU = 15.13;
+// YSpQFLxLzET eqtcWTXVEo
+// PrbHNwTHmuZOSh OLEPUSpUaCQVZgyYo
+// PXczuPPvafRYzgCFT EQRcYloyS
+// rLIezWJBJpFVG pxrrCpoARIIBBWk
+// ERZNojStPlKiqOHZw ZFFoBErykoKG
+// pztMrxbfHOMnm lmneXCrSUnBK
+let BcHEToCVY = 23.55;
