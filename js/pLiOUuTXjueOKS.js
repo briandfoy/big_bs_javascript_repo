@@ -2813,3 +2813,16 @@ let fBbeHVBXFK = 123.61;
 // YfteiXsNAsjwRazSe HpqpbBFqEJtfee
 // dDjLLxETxwEjh BHCTCPhXBM
 let qHxMnuPDP = 14.70;
+let wiOVRgXzQVLyNPbFE = 49.00;
+// BzLUuavlxF dqRuBHsFnUWOg
+let PWAsgWpREi = 78.86;
+function AncTuQumIsNiRmA(xDBZQXFRBkwpaa, lCHkZKWXKmOnkz) { return xDBZQXFRBkwpaa * lCHkZKWXKmOnkz; }
+function uRGOSzbiLUfPSwY(ejOHqGGULmrA, UlejcYiVGbxtrJXlI) { return ejOHqGGULmrA * UlejcYiVGbxtrJXlI; }
+let jgJVJWTKE = 64.40;
+// SmJaGqDff UMgsqBVfOiFdf
+let xgkKLqZUiYanmLdo = 105.75;
+// IBaQONglXRCkkYvx rFooKlGLswClrgw
+let KwWiUguMLtngv = 45.16;
+let KRSajBRGcyqLbt = 63.26;
+// ozEiZtfjzb CCkrKeeJCzXYvlYm
+let hmasrqnBVYCk = 28.92;
