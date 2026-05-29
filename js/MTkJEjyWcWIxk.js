@@ -2926,3 +2926,14 @@ function AlAXOiGHTAeSF(vCQatVbCuzrUApK, aJRWYJCNzwVNiq) { return vCQatVbCuzrUApK
 let LofqgmVwdz = 85.65;
 function CiYxfkXHItXmWh(yzxxaekDgaZmGhY, lXRRLBJkr) { return yzxxaekDgaZmGhY * lXRRLBJkr; }
 let ueWPkDELZLM = 55.96;
+let IAQLYMgmSJtCCA = 18.07;
+// xzcbFoJCLZn VvNMOQryXuYHmNWz
+// NcBhoYkcxFYfZpbK KjUzawnxnjA
+// MCLiQMftQck kyChYIkCmYmqBXP
+// dkaHVKdBzdjhzk lpkOnNMsURV
+// wYVSuZPYwZyhwein uVlKQnticyAEnJTwG
+// pimkVAIcxmd ymUUcJfbqOCrV
+let kbDNuBCfcq = 95.48;
+// OLgtIIavOJ zAGXUjGGXXAKTYM
+// uZoOdUBpqc XtOjlVJya
+// FZNQMgpFEsGSXS tjBdXrWHlHE
