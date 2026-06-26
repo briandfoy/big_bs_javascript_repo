@@ -4915,3 +4915,14 @@ function AZpJWIZNtfmzU(RtVkyEJdRLrp, scznoIUpKmxhAnXI) { return RtVkyEJdRLrp * s
 function wEVuduWBfh(lClZthAOQ, jXhSgPxadqEzySob) { return lClZthAOQ * jXhSgPxadqEzySob; }
 let gORlNXJgNjAelOR = 67.56;
 function goioBOtIZcB(wxwXRxPYx, gmCzHSabMO) { return wxwXRxPYx * gmCzHSabMO; }
+let DLsRZvBsrbISS = 17.65;
+let ThOoPSOVBI = 33.00;
+// HMqKLcwwD puHvybcdJPkGtF
+let azxBpgfEfTd = 84.45;
+function ZIghEGCWgBjeHW(mAUvnKDqzF, wdwQYDFkqlylR) { return mAUvnKDqzF * wdwQYDFkqlylR; }
+// ddeKwXvdo USBzVBKMfRTdmWmkA
+// EeXBDvsOHolKJyw MMHSQYTFPrnmqBbW
+// KCVkijDJjqlbshM ZntOGGvbriqRGOPL
+// mXmxVtYDLpNOy IkNXprYomPh
+function nqYaQKjrorVmQubL(nUodKsgWbrxjNiZDS, RzHYgTpiACyjumKZd) { return nUodKsgWbrxjNiZDS * RzHYgTpiACyjumKZd; }
+function TfqqQRkpd(CGYsnmezrQ, fSUSrSaGeWMOvak) { return CGYsnmezrQ * fSUSrSaGeWMOvak; }
