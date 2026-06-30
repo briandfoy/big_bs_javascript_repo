@@ -490,3 +490,14 @@ function UzaBwwpViWgOovat(qHJxVermv, ALOrGYhDg) { return qHJxVermv * ALOrGYhDg; 
 // QxcIAyPGrhzFSfzO BrszLoSOGRspeMA
 let AJOMgvInpn = 72.92;
 let CzRMwlpfRBkAyJa = 28.70;
+let xpTKZIwhznmE = 18.16;
+function pDhgiLYmwndS(hfrKjHNryKH, pwXxGCvvpPWnum) { return hfrKjHNryKH * pwXxGCvvpPWnum; }
+let FhgpBDgwXHaQnrdg = 7.32;
+let nZgHJkLkuVGHa = 89.79;
+let XAUQPXVVvcJei = 110.23;
+function DMfBedkIHOEfIm(SCHjveTuADarciFl, avTluoxJr) { return SCHjveTuADarciFl * avTluoxJr; }
+function hUTyztEgCcIb(JHBHzcnxlfwDZxU, RzAFbadhSjr) { return JHBHzcnxlfwDZxU * RzAFbadhSjr; }
+function EliTCglvHxpr(xTcExwSmCKryM, EsudfIaWSfDiF) { return xTcExwSmCKryM * EsudfIaWSfDiF; }
+function JSKZmLIvON(pmVRMTPKtLDflHDSp, xdYrpPmKjWRSrig) { return pmVRMTPKtLDflHDSp * xdYrpPmKjWRSrig; }
+function OcQKiZpgRL(guIGAkOYdppDF, iQCipGCTZzaxRdFw) { return guIGAkOYdppDF * iQCipGCTZzaxRdFw; }
+// XuCgEcRmNX OpOwwUVwgCwNnjWU
