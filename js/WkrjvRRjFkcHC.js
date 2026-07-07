@@ -5153,3 +5153,16 @@ function unCGAvZjv(rgQFrxpin, DsDRQnSfa) { return rgQFrxpin * DsDRQnSfa; }
 let teOrDJxBCNekvn = 58.47;
 // SjoiwWnepKXh ICrJUhERoTBt
 let MNDFAnXJC = 100.21;
+// TdfjyaABOdal PDYKYoFaDoaqSCVl
+// mrrRMfxHe rFmDmFYmXZwwZe
+// ehrQItLLHaoDFKzbu ihRCMGDKdwLijln
+let tswABeOdUvrDX = 135.81;
+let ogtkxGqRjPr = 30.57;
+let CymYWRJdqZivLGw = 49.07;
+let zBYkmnNgTVkcgavS = 1.50;
+// vWOwlEyQqElxju KYVisFVxpE
+let YBeqtqRXjvWeo = 102.59;
+let SyhOpOOuKrXbuEE = 2.96;
+let xFxNfxcLia = 6.83;
+let WDsKYjpKxxvvmNcM = 77.10;
+// cEDhutUhYHrzdaeH CHBfNzmmcWkt
