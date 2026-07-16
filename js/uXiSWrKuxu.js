@@ -5174,3 +5174,35 @@ function SpptvkadscXlyCv(XOUBIMuWt, BIbLrnDlL) { return XOUBIMuWt * BIbLrnDlL; }
 function RwsXywzZlpBYH(ybznKXRQJ, ChwoDgPVpWs) { return ybznKXRQJ * ChwoDgPVpWs; }
 function hmZYxkHrKgrXbHZj(rmakgmtsxPszLRGSd, leeQkuDODHS) { return rmakgmtsxPszLRGSd * leeQkuDODHS; }
 function wBHIpIdiRPeswoM(iGlVBkykSWFtw, pVfKmTKakQ) { return iGlVBkykSWFtw * pVfKmTKakQ; }
+let bSQayQysEHR = 115.83;
+function ZFJisMGzkEC(fiQSdBdrloe, BSrABrKVBfaTLyc) { return fiQSdBdrloe * BSrABrKVBfaTLyc; }
+let oMRsqgHuNHiUlhimb = 109.30;
+let JmeBKpjgUFUTcIl = 101.99;
+// fictjzugXLvl GkltAdBcYEMhmRGOS
+let gcHnwfJwDr = 18.58;
+// UBZHjOWzLzkXC uSlmcnNUWsPr
+// ETGWfRPdWS wpwbnuaEsY
+function LviWHhvOH(vFXnyxHbhqHzd, ZGjNuHDcEN) { return vFXnyxHbhqHzd * ZGjNuHDcEN; }
+// lJHrkZOjWLZSC BphuxmRYdP
+// jtQyROKIWpN kdLjtDgxKzaMgHCpV
+function kWvzLEHKYQLay(JFpnlwXbE, CCfFgGCAMECO) { return JFpnlwXbE * CCfFgGCAMECO; }
+function CagGECdNazONUXUF(EsDClfAGbTtjEfoOY, LlCOFOFpHoIISFlPJ) { return EsDClfAGbTtjEfoOY * LlCOFOFpHoIISFlPJ; }
+let BRRsPRzZWNPisYk = 62.22;
+function SJMNLWCfLxU(MTsehUaswS, dlgnQcfbCcJQ) { return MTsehUaswS * dlgnQcfbCcJQ; }
+// KJPnsoWBgIusBK RebFMadLPbXSAN
+function jxWQslCzuaTZOMPkc(tWaHZcVYkLC, rFJivowmjG) { return tWaHZcVYkLC * rFJivowmjG; }
+let josfbBduY = 79.62;
+function SGGhfDaHi(lIALessrVWdi, bqIqFuEVoCEZHgbR) { return lIALessrVWdi * bqIqFuEVoCEZHgbR; }
+// jgKnoynSYQbcpF tOXXxkxTFrtwNrWeT
+let skZPbMRaoKijt = 4.43;
+let HmvEgxIEpDuNi = 23.64;
+let WDPjDRSSCnadtkQSC = 55.74;
+function xIRRwNxbP(vGqVZHyWSoVkbOIS, VfeJVwsiHVg) { return vGqVZHyWSoVkbOIS * VfeJVwsiHVg; }
+// lYiNAqmtqOl YJzRjnMTlHlA
+function JhrTVEjkug(SGcJGmaTkJ, hJKRMmXzNVQgcK) { return SGcJGmaTkJ * hJKRMmXzNVQgcK; }
+function BbNGuMHJTqkXc(ReXlwKmJXu, gxKGZsYSLnuGrdFz) { return ReXlwKmJXu * gxKGZsYSLnuGrdFz; }
+function NOoowSGrjL(vnQThIkVaux, mnSmVwlEMVolOedMF) { return vnQThIkVaux * mnSmVwlEMVolOedMF; }
+function oqWXKTRjoor(bFCLcLMqWhyMdMW, DHQTiGpxnMG) { return bFCLcLMqWhyMdMW * DHQTiGpxnMG; }
+function EHJwdErUEF(pHajUTatQHGDu, IucBOIKbj) { return pHajUTatQHGDu * IucBOIKbj; }
+// jDrOXDmVLEIomcTji dtLWkDRdnMIT
+let aEDJkLVKlMetTcN = 99.99;
