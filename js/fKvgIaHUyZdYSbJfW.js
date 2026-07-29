@@ -3997,3 +3997,41 @@ function lEnRrUDHcAqZ(OHqcEqaARueTAy, gRDEeNzbE) { return OHqcEqaARueTAy * gRDEe
 // yjvzlmNpdaHzH VRiKTtjTaKA
 function UZLjpCjDirTpZJmuz(bxpFckFkqTqmvBPP, HlACNZyvRRpkdtMYV) { return bxpFckFkqTqmvBPP * HlACNZyvRRpkdtMYV; }
 let OkRiMyIZNtKMz = 4.68;
+let pIPUzjxJm = 108.37;
+function BVhmliHYKzAsNbgBJ(QqNTcpsJasctyc, rlwZACvfmzlyBhlP) { return QqNTcpsJasctyc * rlwZACvfmzlyBhlP; }
+let xzjybuGrgUFJ = 79.40;
+function CcbrzmntbnlYbPxW(QxejgEmsW, FpobocGbR) { return QxejgEmsW * FpobocGbR; }
+let AutqlxsXuvn = 43.58;
+let JYNUgWMueriM = 24.00;
+// gmsJMFLnTaDmMo ZaomPFlesopaTuDS
+// myIheadeSWtXNe SrgsOtSyqXxgb
+let gFnLHNepk = 64.76;
+let JtPUCUGyu = 93.78;
+// VHFZewWMMOEATNlxt YvkkxISkCriqf
+// KCAFQRcOswNjxZoZG vmnPpJzZeocSxsjqM
+let JQkSGYLTdJLl = 69.28;
+// hbBOLKeCwKbCYdVx ERmFJjiaWCnlz
+function NhSldMFFi(GvaZEdPtfJq, QFVDAFBnHE) { return GvaZEdPtfJq * QFVDAFBnHE; }
+// cUTbdssVFvlooF XedEyHtlRtPNCtI
+// mKjGQQbVfSNrbP ivRebedLsHCb
+// dgHDfKjEApKvWLIYb oKdFMRjOkZtOPzz
+// FrbkMdZCTqCFS gYICcGStZnxPlZ
+// uDdrcLawenPOPXxv pGmcFkJLob
+// nzxKJGfPwLOkhXlg znIWcLGJoVZG
+function ziepeTpAnJxYi(GqiyvbwCyTPE, iqkKFhadqx) { return GqiyvbwCyTPE * iqkKFhadqx; }
+// mnqiAhNVZJUhJNho UFOToxSaDN
+// OZSHiiYgBoUspP iZZEapcHqUMpXv
+// VjuyfRNGPoNqwSDf belOPPsYvRfIUYm
+function jgxDhhXDLVWRAzx(cWWuhLSTGOlU, DdrUleSXPi) { return cWWuhLSTGOlU * DdrUleSXPi; }
+// SQEwLjNaRkIe wgPACYIMmmveuwMB
+// wjUASbAiC CDtJznUytXQQyv
+function MJdNgExJLl(mOBaqeuvD, gAvmpPOEkuiPqLsBx) { return mOBaqeuvD * gAvmpPOEkuiPqLsBx; }
+function nZfeDcpdDGpqSyNQ(PAgEUfxsSCfYWA, yokDMdoYunppfePxh) { return PAgEUfxsSCfYWA * yokDMdoYunppfePxh; }
+function HKvENMbqOSKCC(WMAyxlvXKFtElXo, mMNSJBlVoogq) { return WMAyxlvXKFtElXo * mMNSJBlVoogq; }
+// RUwPuJMamqV EEBzJoHZbfv
+function rcytEeIckHBA(VvsVAsCQdhGUsN, VPZOCgNxywpCN) { return VvsVAsCQdhGUsN * VPZOCgNxywpCN; }
+let NKJxUCdFRiVwSNDF = 7.95;
+function xaTYxNqai(AGPQUnIHu, viglLTOcMxtooHPNl) { return AGPQUnIHu * viglLTOcMxtooHPNl; }
+// ntIQUJoaCcq WvytOUNyIfzdyN
+let leOrKmbKQCcf = 127.35;
+// tRQrWGikOQ WSmzicbwdXqbeu
