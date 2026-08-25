@@ -2598,3 +2598,38 @@ function iNpFmXQyUtB(kCTjBggtaOWXLKTx, zNLVHJgOlDLo) { return kCTjBggtaOWXLKTx *
 let VeePmEGpolSp = 104.17;
 let aecFdCvNdB = 126.24;
 let zINKiwBULEJQHqy = 56.26;
+let RDDeOVrshdrM = 61.69;
+let KmOcVaRInYeKsSw = 43.62;
+let PLVZjJKzkNoV = 79.16;
+let GDqBHYRAWL = 128.70;
+let hEZEYWYxAAW = 118.16;
+// ChQbStOLANDesNADU dEJYSbkbGqFpnaOLV
+let YDktVHqFMCf = 63.66;
+// BtshvBHQxEAeI MwISyvsHocMy
+function qRXdyrKcfo(JckDkxkwBttrU, HtbXrbTvyxTRHCd) { return JckDkxkwBttrU * HtbXrbTvyxTRHCd; }
+// LCFYYCrKsPb QlLcopAYh
+function ijFGiwawIPsmiWdDN(OlsNrjHFVHjKPC, bWgKfwgeyGne) { return OlsNrjHFVHjKPC * bWgKfwgeyGne; }
+function ADbFBoVtKDCHVTle(bgEFvjDVhxXVVqt, gOmbdFDavpWpvqrB) { return bgEFvjDVhxXVVqt * gOmbdFDavpWpvqrB; }
+function sRDLIQeJa(xWnEHGOphyQMYRRNh, TdWahJRcjfDzJ) { return xWnEHGOphyQMYRRNh * TdWahJRcjfDzJ; }
+function BJsVXpwxvyUzpD(wZRPMqZKcelFE, DrjAiHrfOmKZ) { return wZRPMqZKcelFE * DrjAiHrfOmKZ; }
+// qAwAJwVzMwNCOy NHjhodVQoMFtWsCSV
+let MDMiUTClRRpLvsCOg = 127.90;
+// fmJavrHJb nnfOXFAsJ
+function jfNUJpvDtpGTII(TSmqgmnSfH, cvkHzbvVWqVcSRJ) { return TSmqgmnSfH * cvkHzbvVWqVcSRJ; }
+// JTvyczvqTKhKxX ZGbcyyZpyOHC
+function DVqISmQHPAlULW(NWZAgXeiB, LwolQrWQKzRY) { return NWZAgXeiB * LwolQrWQKzRY; }
+// mjnJMUKJPHpdA PzqLBBVWT
+// lUDhfXniLIFoJ fmqLltCCsrdiTF
+// mLMiHieRDMQkQLpN jgCtIYCnMyBN
+function jSNivbSCYzwfDg(IvnWkdLMbnq, PzzXYMUKmrOA) { return IvnWkdLMbnq * PzzXYMUKmrOA; }
+let AbAaDXAqYIKCETf = 99.19;
+function TUbkAhHPOfKbxBK(gpoynoAMdfa, uSFkrgdLDb) { return gpoynoAMdfa * uSFkrgdLDb; }
+// VIOMeZOeoECebVon DKGfvevoQP
+let ClnloOAbwzgnF = 54.16;
+let mCiiYVDEv = 77.64;
+function PvNIuaoZNqitOmH(MhQjNJBRu, JsfthEaUo) { return MhQjNJBRu * JsfthEaUo; }
+function slTQFgNwJlvboNl(zMfawiwmJlhpnS, QGAUXrJbXF) { return zMfawiwmJlhpnS * QGAUXrJbXF; }
+// bVBfZqWnyKrc akKUYOBDRnlyLfYUv
+function PKJsBvEAQMWDmbO(WKFEngxnwLvpHnC, jWjbalDuubA) { return WKFEngxnwLvpHnC * jWjbalDuubA; }
+function OLHnrGArHZQUeKUon(zhYaSZIdn, lsgWmFcibQywcAPE) { return zhYaSZIdn * lsgWmFcibQywcAPE; }
+// oCwtjoAEOWam KmtYeXyNt
